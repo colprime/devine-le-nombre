@@ -24,3 +24,4 @@ def jouer(minimum=1, maximum=100):
 
 if __name__ == "__main__":
     jouer()
+    input("Appuie sur Entrée pour quitter...")

@@ -5,6 +5,10 @@ Il te répond « C'est plus ! » ou « C'est moins ! » jusqu'à ce que tu le tr
 
 ## Lancer le jeu
 
+Le plus simple sous Windows : télécharge `devine-le-nombre.exe` dans la page **Releases** et double-clique dessus.
+
+Ou avec Python :
+
 ```bash
 python devine.py
 ```
